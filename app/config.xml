@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="http://bitchord.app/samsungtv" version="0.6.0" viewmodes="maximized">
+    <access origin="*" subdomains="true"/>
+    <tizen:application id="BitChordTV.BitChord" package="BitChordTV" required_version="3.0"/>
+    <author>TeamBitChord</author>
+    <content src="index.html"/>
+    <feature name="http://tizen.org/feature/screen.size.normal.1080.1920"/>
+    <icon src="icon.png"/>
+    <name>BitChord</name>
+    <tizen:privilege name="http://tizen.org/privilege/internet"/>
+    <tizen:privilege name="http://tizen.org/privilege/application.launch"/>
+    <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
+    <tizen:profile name="tv-samsung"/>
+    <tizen:service id="BitChordTV.Engine" auto-restart="false" on-boot="false">
+        <tizen:content src="service/engine.js"/>
+        <tizen:name>BitChord Engine</tizen:name>
+        <tizen:icon src="icon.png"/>
+        <tizen:description>Fetches music for BitChord</tizen:description>
+        <tizen:category name="http://tizen.org/category/service"/>
+    </tizen:service>
+    <tizen:setting screen-orientation="landscape" context-menu="disable" background-support="disable" encryption="disable" install-location="auto" hwkey-event="enable"/>
+</widget>
